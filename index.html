@@ -17,6 +17,18 @@
    ============================================================ */
 
 :root{
+  /* ============================================================
+     IMAGE MANIFEST — swap any photo by editing ONE line below.
+     All are hotlinked from Unsplash. Replace with the client's
+     real Facebook project photos before/if the site goes live.
+     ============================================================ */
+  --img-hero:url('https://images.unsplash.com/photo-1533460004989-cef01064af7e?q=80&w=1900&auto=format&fit=crop');          /* lush green grass — hero bg (sits under dark scrim) */
+  --img-svc-mowing:url('https://images.unsplash.com/photo-1558904541-efa843a96f01?q=80&w=1200&auto=format&fit=crop');       /* lawn mower on fresh-cut grass */
+  --img-svc-cleanup:url('https://images.unsplash.com/photo-1589923188290-0432a82d1e64?q=80&w=1200&auto=format&fit=crop');  /* lawncare — professional mowing stripes on a well-maintained lawn */
+  --img-svc-commercial:url('https://images.unsplash.com/photo-1592595896551-12b371d546d5?q=80&w=1200&auto=format&fit=crop');/* manicured lawn in front of a building */
+  --img-svc-seasonal:url('https://images.unsplash.com/photo-1445262102387-5fbb30a5e59d?q=80&w=1200&auto=format&fit=crop');  /* autumn leaves / seasonal turnover */
+  --img-why:url('https://images.unsplash.com/photo-1557428888-2cd3fc78b459?q=80&w=1000&auto=format&fit=crop');             /* landscaping — gardener trimming hedges with professional equipment */
+  --img-area:url('https://images.unsplash.com/photo-1449844908441-8829872d2607?q=80&w=1100&auto=format&fit=crop');          /* suburban home with front lawn */
   --pine:#17301F;
   --pine-deep:#0F2115;
   --turf:#2E6B34;
@@ -86,7 +98,7 @@ nav.main a:hover{color:var(--pine)}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;color:#fff;background:var(--pine);overflow:hidden}
-.hero-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?q=80&w=1900&auto=format&fit=crop');background-size:cover;background-position:center}
+.hero-bg{position:absolute;inset:0;background-image:var(--img-hero);background-size:cover;background-position:center}
 /* Heavy scrim = guaranteed heading contrast over any photo */
 .hero-scrim{position:absolute;inset:0;background:linear-gradient(100deg,rgba(11,26,16,.94) 0%,rgba(15,33,21,.86) 46%,rgba(15,33,21,.55) 78%,rgba(15,33,21,.38) 100%)}
 .hero .wrap{position:relative;padding-top:88px;padding-bottom:96px;max-width:1160px}
@@ -134,7 +146,6 @@ section{padding:78px 0}
 .why li{display:flex;gap:12px;align-items:flex-start;color:#EAF2E8}
 .why li svg{flex:none;margin-top:3px}
 .why-img{border-radius:var(--radius);overflow:hidden;border:4px solid rgba(255,255,255,.14);box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.why-img img{height:420px;width:100%;object-fit:cover}
 .stat-band{display:flex;flex-wrap:wrap;gap:36px;margin-top:30px}
 .stat b{font-family:var(--display);font-weight:900;font-size:2rem;color:var(--ember);display:block;line-height:1}
 .stat span{font-size:.85rem;color:#C9DAC6;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
@@ -284,7 +295,7 @@ footer a:hover{text-decoration:underline}
     </div>
     <div class="svc-grid">
       <article class="svc">
-        <div class="svc-img" style="background-image:url('https://images.unsplash.com/photo-1558904541-efa843a96f01?q=80&w=1200&auto=format&fit=crop')">
+        <div class="svc-img" style="background-image:var(--img-svc-mowing)">
           <span class="svc-tag">Residential</span>
         </div>
         <div class="svc-body">
@@ -294,7 +305,7 @@ footer a:hover{text-decoration:underline}
         </div>
       </article>
       <article class="svc">
-        <div class="svc-img" style="background-image:url('https://images.unsplash.com/photo-1508873696983-2dfd5898f08b?q=80&w=1200&auto=format&fit=crop')">
+        <div class="svc-img" style="background-image:var(--img-svc-cleanup)">
           <span class="svc-tag">Residential</span>
         </div>
         <div class="svc-body">
@@ -304,7 +315,7 @@ footer a:hover{text-decoration:underline}
         </div>
       </article>
       <article class="svc">
-        <div class="svc-img" style="background-image:url('https://images.unsplash.com/photo-1626378764566-52922a92d8b8?q=80&w=1200&auto=format&fit=crop')">
+        <div class="svc-img" style="background-image:var(--img-svc-commercial)">
           <span class="svc-tag com">Commercial</span>
         </div>
         <div class="svc-body">
@@ -314,7 +325,7 @@ footer a:hover{text-decoration:underline}
         </div>
       </article>
       <article class="svc">
-        <div class="svc-img" style="background-image:url('https://images.unsplash.com/photo-1509587584298-0f3b3a3a1797?q=80&w=1200&auto=format&fit=crop')">
+        <div class="svc-img" style="background-image:var(--img-svc-seasonal)">
           <span class="svc-tag com">Commercial</span>
         </div>
         <div class="svc-body">
@@ -345,8 +356,8 @@ footer a:hover{text-decoration:underline}
         <div class="stat"><b>100%</b><span>Satisfaction standard</span></div>
       </div>
     </div>
-    <div class="why-img">
-      <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=1000&auto=format&fit=crop" alt="Well-kept green lawn and garden beds">
+    <div class="why-img" role="img" aria-label="Hands-on landscaping and planting work">
+      <div style="background-image:var(--img-why);background-size:cover;background-position:center;height:420px;width:100%"></div>
     </div>
   </div>
 </section>
@@ -400,7 +411,7 @@ footer a:hover{text-decoration:underline}
       </div>
     </div>
     <div style="border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)">
-      <img src="https://images.unsplash.com/photo-1560749003-f4b1e17e2dfd?q=80&w=1100&auto=format&fit=crop" alt="Suburban neighborhood street with green lawns" style="height:320px;width:100%;object-fit:cover">
+      <div role="img" aria-label="Suburban home with a green front lawn" style="background-image:var(--img-area);background-size:cover;background-position:center;height:320px;width:100%"></div>
     </div>
   </div>
 </section>
